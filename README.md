@@ -27,8 +27,9 @@ re-derived by a test. My interest is the part of finance that is actually hard
 to fake — multiple-testing control, out-of-sample decay, arbitrage-free
 surfaces, execution.
 
-I run systematic equity alpha research on **WorldQuant BRAIN's China equity
-competitions** and write up the labs here.
+On the research side I'm a **WorldQuant BRAIN Research Consultant** —
+selected into the platform's consultant programme for systematic equity alpha
+research — and I write up my independent labs here.
 
 ---
 
