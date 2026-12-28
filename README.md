@@ -1,18 +1,25 @@
-<h1 align="center">Virus-Preet</h1>
+<div align="center">
 
-<p align="center">
-  <b>Quantitative research, built in the open and verified against the data.</b><br>
-  Systematic equity alpha &middot; volatility surfaces &middot; multiple-testing statistics
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&lines=Quantitative+research+in+the+open;212+predictors+%C3%97+1%2C200+months;797%2C826+option+trades%2C+one+surface;Every+README+number+is+checked+by+a+test" alt="Typing SVG" />
+
+<p>
+  <a href="https://github.com/Virus-Preet/factor-zoo-lab"><img alt="Factor Zoo Lab" src="https://img.shields.io/badge/Factor%20Zoo%20Lab-212%20predictors%20%C3%97%201%2C200%20months-1f6feb?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/Virus-Preet/vol-surface-lab"><img alt="Vol Surface Lab" src="https://img.shields.io/badge/Vol%20Surface%20Lab-797%2C826%20option%20trades-1f6feb?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Virus-Preet/factor-zoo-lab"><img alt="Factor Zoo Lab" src="https://img.shields.io/badge/Factor%20Zoo%20Lab-212%20predictors%20%C3%97%201%2C200%20months-1f6feb?style=flat-square"></a>
-  <a href="https://github.com/Virus-Preet/vol-surface-lab"><img alt="Vol Surface Lab" src="https://img.shields.io/badge/Vol%20Surface%20Lab-797%2C826%20option%20trades-1f6feb?style=flat-square"></a>
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white">
+  <img alt="License MIT" src="https://img.shields.io/badge/Open%20source-MIT-3fb950?style=for-the-badge&logo=opensourceinitiative&logoColor=white">
 </p>
+
+</div>
 
 ---
 
-## About
+## 🧑‍🔬 About
 
 I build self-contained quantitative research repos: a pinned public dataset, a
 pipeline that reproduces its source numbers, and every claim in the README
@@ -20,12 +27,27 @@ re-derived by a test. My interest is the part of finance that is actually hard
 to fake — multiple-testing control, out-of-sample decay, arbitrage-free
 surfaces, execution.
 
-Background: Python, statistics, C++. I run systematic equity alpha research
-on WorldQuant BRAIN's China equity competitions and write up the labs here.
+I run systematic equity alpha research on **WorldQuant BRAIN's China equity
+competitions** and write up the labs here.
 
 ---
 
-## Featured projects
+## 🧰 Stack & skills
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,html,css,threejs,git,github,linux,bash,npm,vscode&theme=dark" alt="skill icons" />
+  </a>
+</p>
+
+**Quant tooling** `NumPy` · `pandas` · `SciPy` · `Matplotlib` · `PyArrow / Parquet` · `openpyxl` · `pytest`
+**Languages & web** `Python` · `C++` · `TypeScript` · `JavaScript` · `HTML / CSS` · `WebGL / Three.js` · `Bash`
+**Workflow** `Git` · `Linux` · `npm / WXT` · `VS Code`
+**Statistics for finance** multiple-testing control (Benjamini–Hochberg, Benjamini–Yekutieli, Holm, Bonferroni, Harvey–Liu–Zhu, bootstrap max-t) · out-of-sample decay · stochastic volatility (SSVI / SVI, Black-76, risk-neutral densities) · systematic alpha research
+
+---
+
+## 📊 Featured projects
 
 ### [Factor Zoo Replication Lab](https://github.com/Virus-Preet/factor-zoo-lab)
 
@@ -75,32 +97,38 @@ on WorldQuant BRAIN's China equity competitions and write up the labs here.
 
 ---
 
-## Also building
+## 🛠️ Also building
 
 | Project | What it is |
 | --- | --- |
 | [Kavach](https://github.com/Virus-Preet/Kavach) | A local privacy shield for AI chats. A Chrome/Firefox extension that finds Indian personal data (Aadhaar, PAN, bank, names, addresses) in pasted text, screenshots, PDFs and PowerPoint files and masks it **on-device** before it reaches ChatGPT, Gemini or Claude — OCR, QR/barcode and face blurring, reversible placeholders. *Hacktoberfest Hack Day Pune 2026, Track 1: Best Open-Source AI Project.* MIT. |
 | [minigit](https://github.com/Virus-Preet/minigit) | Git rebuilt from scratch in dependency-free Python: object store, SHA-1 content addressing, trees, commits, branches, staging area. It writes **real Git objects**, so `git log` reads its repositories. *Hello FOSS 2026* (WnCC, IIT Bombay). |
-| [portfolio](https://github.com/Virus-Preet/portfolio) | Personal site with a hand-written 3D scene — [preet-portfolio-nu.vercel.app](https://preet-portfolio-nu.vercel.app) |
+| [portfolio](https://github.com/Virus-Preet/portfolio) | Personal site with a hand-written Three.js scene — [preet-portfolio-nu.vercel.app](https://preet-portfolio-nu.vercel.app) |
 
 ---
 
-## Toolkit
+## 🎯 Fun facts from the labs
 
-`Python` · `NumPy` · `pandas` · `SciPy` · `Matplotlib` · `PyArrow / Parquet` · `pytest` · `C++`
-
-**Statistics for finance:** multiple-testing control (Benjamini–Hochberg,
-Benjamini–Yekutieli, Holm, Bonferroni, Harvey–Liu–Zhu, bootstrap max-t),
-out-of-sample decay analysis, stochastic volatility (SSVI/SVI, Black-76,
-risk-neutral densities), systematic alpha research.
+- 🧮 **The factor zoo is smaller than it looks** — 194 published predictors are worth about **12.3 independent bets**.
+- 📉 **Edges decay** — the mean predictor loses **51%** of its monthly return after its sample ends.
+- 🎲 **One 14-parameter surface beats 55** — and still reprices a risk-neutral density to 7.58e-5.
+- 🕵️ **0 bytes leave your laptop** — Kavach masks Aadhaar numbers, QR codes and faces locally before the chat ever sees them.
 
 ---
 
-## Currently
+## 📈 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Virus-Preet&theme=tokyonight&hide_border=true" alt="streak stats" />
+</p>
+
+---
+
+## 🚀 Currently
 
 - Extending the lab series: **market impact and execution scheduling**, then
   **order-flow-imbalance stat arb**.
-- Interested in reproducible quantitative finance, open datasets and
-  peer review of research code.
+- Interested in reproducible quantitative finance, open datasets and peer
+  review of research code.
 
 <p align="center"><sub>Every number above is taken from the linked repo's own verified results.</sub></p>
