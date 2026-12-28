@@ -1,10 +1,19 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&lines=Quantitative+research+in+the+open;212+predictors+%C3%97+1%2C200+months;797%2C826+option+trades%2C+one+surface;Every+README+number+is+checked+by+a+test" alt="Typing SVG" />
+```text
+ ██╗   ██╗██╗██████╗ ██╗   ██╗███████╗
+ ██║   ██║██║██╔══██╗██║   ██║██╔════╝
+ ██║   ██║██║██████╔╝██║   ██║███████╗
+ ╚██╗ ██╔╝██║██╔══██╗██║   ██║╚════██║
+  ╚████╔╝ ██║██║  ██║╚██████╔╝███████║
+   ╚═══╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝
+```
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=2EA043&center=true&vCenter=true&width=680&lines=%24+whoami;Virus-Preet+-+quant+research+in+the+open;212+predictors+%C3%97+1%2C200+months;797%2C826+option+trades%2C+one+surface;%24+pytest+-q+%E2%86%92+all+green" alt="Typing SVG" />
 
 <p>
-  <a href="https://github.com/Virus-Preet/factor-zoo-lab"><img alt="Factor Zoo Lab" src="https://img.shields.io/badge/Factor%20Zoo%20Lab-212%20predictors%20%C3%97%201%2C200%20months-1f6feb?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/Virus-Preet/vol-surface-lab"><img alt="Vol Surface Lab" src="https://img.shields.io/badge/Vol%20Surface%20Lab-797%2C826%20option%20trades-1f6feb?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/Virus-Preet/factor-zoo-lab"><img alt="Factor Zoo Lab" src="https://img.shields.io/badge/Factor%20Zoo%20Lab-212%20predictors%20%C3%97%201%2C200%20months-1A7F37?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/Virus-Preet/vol-surface-lab"><img alt="Vol Surface Lab" src="https://img.shields.io/badge/Vol%20Surface%20Lab-797%2C826%20option%20trades-1A7F37?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 <p>
@@ -12,45 +21,44 @@
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
   <img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white">
-  <img alt="License MIT" src="https://img.shields.io/badge/Open%20source-MIT-3fb950?style=for-the-badge&logo=opensourceinitiative&logoColor=white">
+  <img alt="License MIT" src="https://img.shields.io/badge/Open%20source-MIT-2EA043?style=for-the-badge&logo=opensourceinitiative&logoColor=white">
 </p>
 
 </div>
 
 ---
 
-## 🧑‍🔬 About
+```console
+preet@quant:~$ whoami
+Virus-Preet — quantitative research in the open: systematic equity alpha,
+volatility surfaces, multiple-testing statistics.
 
-I build self-contained quantitative research repos: a pinned public dataset, a
-pipeline that reproduces its source numbers, and every claim in the README
-re-derived by a test. My interest is the part of finance that is actually hard
-to fake — multiple-testing control, out-of-sample decay, arbitrage-free
-surfaces, execution.
+preet@quant:~$ cat about.txt
+Self-contained research repos: a pinned public dataset, a pipeline that
+reproduces its source numbers, and every claim in the README re-derived
+by a test. The part of finance that is hard to fake — multiple-testing
+control, out-of-sample decay, arbitrage-free surfaces, execution.
 
-On the research side I'm a **WorldQuant BRAIN Research Consultant** —
-selected into the platform's consultant programme for systematic equity alpha
-research — and I write up my independent labs here.
-
----
-
-## 🧰 Stack & skills
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,html,css,threejs,git,github,linux,bash,npm,vscode&theme=dark" alt="skill icons" />
-  </a>
-</p>
-
-**Quant tooling** `NumPy` · `pandas` · `SciPy` · `Matplotlib` · `PyArrow / Parquet` · `openpyxl` · `pytest`
-**Languages & web** `Python` · `C++` · `TypeScript` · `JavaScript` · `HTML / CSS` · `WebGL / Three.js` · `Bash`
-**Workflow** `Git` · `Linux` · `npm / WXT` · `VS Code`
-**Statistics for finance** multiple-testing control (Benjamini–Hochberg, Benjamini–Yekutieli, Holm, Bonferroni, Harvey–Liu–Zhu, bootstrap max-t) · out-of-sample decay · stochastic volatility (SSVI / SVI, Black-76, risk-neutral densities) · systematic alpha research
+On the research side I'm a WorldQuant BRAIN Research Consultant —
+selected into the platform's consultant programme for systematic equity
+alpha research — and I write up my independent labs here.
+```
 
 ---
 
-## 📊 Featured projects
+## `$ ls -la ~/labs`
 
-### [Factor Zoo Replication Lab](https://github.com/Virus-Preet/factor-zoo-lab)
+```text
+drwxr-xr-x  factor-zoo-lab    212 predictors × 1,200 months · multiple-testing corrections
+drwxr-xr-x  vol-surface-lab   797,826 option trades · SSVI + risk-neutral density + signal
+drwxr-xr-x  Kavach            on-device PII shield for AI chats  (TypeScript + Python)
+drwxr-xr-x  minigit           git from scratch in dependency-free Python
+drwxr-xr-x  portfolio         personal site with a hand-written Three.js scene
+```
+
+---
+
+## `$ cat factor-zoo-lab/README.md`
 
 > Does the factor zoo survive multiple testing? A replication on the full
 > Chen–Zimmermann *Open Source Asset Pricing* panel — **212 predictors, 1,200
@@ -77,7 +85,9 @@ research — and I write up my independent labs here.
 - Fully pinned (HuggingFace release `Data-Release-2026.10`, commit hash in
   `src/fetch_data.py`), 15 tests, `run_all.py` builds everything in ~5 s.
 
-### [Vol Surface Lab](https://github.com/Virus-Preet/vol-surface-lab)
+---
+
+## `$ cat vol-surface-lab/README.md`
 
 > Arbitrage-free implied volatility surfaces from free public option data:
 > SSVI calibration, risk-neutral density extraction, and a formally tested
@@ -98,7 +108,7 @@ research — and I write up my independent labs here.
 
 ---
 
-## 🛠️ Also building
+## `$ cat also-building.log`
 
 | Project | What it is |
 | --- | --- |
@@ -108,7 +118,22 @@ research — and I write up my independent labs here.
 
 ---
 
-## 🎯 Fun facts from the labs
+## `$ neofetch`
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,html,css,threejs,git,github,linux,bash,npm,vscode&theme=light" alt="skill icons" />
+  </a>
+</p>
+
+**Quant tooling** `NumPy` · `pandas` · `SciPy` · `Matplotlib` · `PyArrow / Parquet` · `openpyxl` · `pytest`
+**Languages & web** `Python` · `C++` · `TypeScript` · `JavaScript` · `HTML / CSS` · `WebGL / Three.js` · `Bash`
+**Workflow** `Git` · `Linux` · `npm / WXT` · `VS Code`
+**Statistics for finance** multiple-testing control (Benjamini–Hochberg, Benjamini–Yekutieli, Holm, Bonferroni, Harvey–Liu–Zhu, bootstrap max-t) · out-of-sample decay · stochastic volatility (SSVI / SVI, Black-76, risk-neutral densities) · systematic alpha research
+
+---
+
+## `$ ./fun.sh`
 
 - 🧮 **The factor zoo is smaller than it looks** — 194 published predictors are worth about **12.3 independent bets**.
 - 📉 **Edges decay** — the mean predictor loses **51%** of its monthly return after its sample ends.
@@ -117,19 +142,25 @@ research — and I write up my independent labs here.
 
 ---
 
-## 📈 GitHub activity
+## `$ uptime`
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Virus-Preet&theme=tokyonight&hide_border=true" alt="streak stats" />
+  <img src="https://streak-stats.demolab.com?user=Virus-Preet&hide_border=true&background=FFFFFF&ring=2EA043&fire=2EA043&currStreakNum=1A7F37&sideNums=1A7F37&currStreakLabel=116329&sideLabels=116329&dates=57606A" alt="streak stats" />
 </p>
 
 ---
 
-## 🚀 Currently
+## `$ history | tail`
 
-- Extending the lab series: **market impact and execution scheduling**, then
-  **order-flow-imbalance stat arb**.
+```console
+preet@quant:~$ cat now.txt
+- Extending the lab series: market impact and execution scheduling, then
+  order-flow-imbalance stat arb.
 - Interested in reproducible quantitative finance, open datasets and peer
   review of research code.
+
+preet@quant:~$ exit
+logout
+```
 
 <p align="center"><sub>Every number above is taken from the linked repo's own verified results.</sub></p>
