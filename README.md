@@ -1,5 +1,3 @@
-<div align="center">
-
 ```text
  ██╗   ██╗██╗██████╗ ██╗   ██╗███████╗
  ██║   ██║██║██╔══██╗██║   ██║██╔════╝
@@ -8,6 +6,8 @@
   ╚████╔╝ ██║██║  ██║╚██████╔╝███████║
    ╚═══╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝
 ```
+
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=2EA043&center=true&vCenter=true&width=680&lines=%24+whoami;Virus-Preet+-+quant+research+in+the+open;212+predictors+%C3%97+1%2C200+months;797%2C826+option+trades%2C+one+surface;%24+pytest+-q+%E2%86%92+all+green" alt="Typing SVG" />
 
